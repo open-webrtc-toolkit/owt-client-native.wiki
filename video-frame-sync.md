@@ -4,7 +4,7 @@ The Video Frame Sync extension is used to communicate an application defined mar
 
 **Name**: “Video Frame Sync” ; “RTP Header Extension for Video Frame Sync”
 
-**Formal name**: https://gihtub.com/open-webrtc-toolkit/owt-client-native/video-frame-sync
+**Formal name**: https://gihtub.com/open-webrtc-toolkit/owt-client-native/wiki/video-frame-sync
 
 **SDP**: “a= name”: “video-frame-sync” ; this is also used in client/cloud signaling.
 

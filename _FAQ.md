@@ -1,0 +1,1 @@
+This page holds the frequently asked questions about OWT native client SDK

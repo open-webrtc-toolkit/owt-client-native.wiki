@@ -24,7 +24,7 @@ Build process of 2.0 version of socket.io on windows is basically the same as Li
 The socket.io library is implemented with limited TLS support. You can build socket.io library with TLS support.
 
 ## Windows
-When running cmake, use for exmaple,  `cmake ../ -DOPENSSL_ROOT_DIR:STRING=c:\ssl_111k_64`.  This requires ssl_111k_64 to contain a prebuilt binary of openssl library, where the build process is trying to access `lib` and `include` directory, as well as openssl.conf under that directory.
+When running cmake, use for example,  `cmake ../ -DOPENSSL_ROOT_DIR:STRING=c:\ssl_111k_64`.  This requires ssl_111k_64 to contain a prebuilt binary of openssl library, where the build process is trying to access `lib` and `include` directory, as well as openssl.conf under that directory.
 
 A sioclient_tls.vcxproj, besides the sioclient.vcxproj will be generated under sioclient.sln when OPENSSL_ROOT_DIR is specified and openssl headers can be found under specified OPENSSL_ROOT_DIR. After you build sioclient.sln, both sioclient.lib(without TLS support) and siocleint_tls.lib(with TLS support) will be created, 
 

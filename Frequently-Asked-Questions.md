@@ -1,1 +1,0 @@
-This page holds the frequently asked questions.

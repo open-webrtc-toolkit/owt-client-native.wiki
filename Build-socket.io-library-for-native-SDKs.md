@@ -17,7 +17,7 @@ Your conference application must use below commands to build 2.0 version of sock
   make
 ````
 
-##Windows
+## Windows
 Build process of 2.0 version of socket.io on windows is basically the same as Linux except the final step.  On Windows a .sln file will be generated. depending on the VC runtime to be used for you application, you may specify VC runtime for all projects in this solution to either /MD, /MT, /MDd or /MTd.  By default the OWT Windows SDK is built with /MT for release build, and /MTd for debug builds, so the socket.io solution will need to be configured accordingly.
 
 # Support TLS

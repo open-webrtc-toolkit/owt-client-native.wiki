@@ -1,4 +1,4 @@
-OWT native SDK currently uses socket.io as the signaling protocol protocol.  
+OWT native SDK currently uses socket.io as the signaling protocol so it is depending on 2.0 version of socket.io-client-cpp project.  
 
 P2P SDK is not implemented directly depending on socket.io, rather, the signaling channel implementation is provided by the sample application, so P2P SDK will not link to socket.io library, nor will it use socket.io headers. But since owt-server-p2p, which is the signaling server, is using socket.io, so your P2P application will need to link to socket.io library as well.
 

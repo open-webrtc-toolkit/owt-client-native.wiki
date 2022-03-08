@@ -36,3 +36,6 @@ Special notes for openssl verison:
 
 ## Linux
 You don't need to specify OPENSSL_ROOT_DIR when running cmake,  but you need to make sure 1.1.1 openssl library will be found by `pkg-config --cflags --libs openssl` before running cmake.
+
+## iOS
+[This external post](https://github.com/kim-company/socket.io-client-cpp-ios-static) has detailed steps to build OWT with socket.io cpp.

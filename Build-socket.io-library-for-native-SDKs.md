@@ -9,7 +9,7 @@ Conference SDK is implemented with signaling channel implementation embedded in 
 Your conference application must use below commands to build 2.0 version of socket.io library for Linux. cmake 2.8 and above is required for generation of build files for both Linux and Windows.
 
 ````
-  git clone --recurse-submodules https://github.com/socketio/socket.io-client-cpp.git -b 2.x
+  git clone --recurse-submodules https://github.com/socketio/socket.io-client-cpp.git -b 2.x-tls
   cd socket.io-client-cpp
   mkdir build
   cd build
@@ -33,6 +33,12 @@ A sioclient_tls.vcxproj, besides the sioclient.vcxproj will be generated under s
 Special notes for openssl verison:
 - You should use the latest version of 1.1.1 openssl libraries for linking to sioclient_tls.
 - If you link to TLS version of sioclient library, OWT SDK must be built with owt_use_openssl=true in gn args. (passing ssl_root to build script). If you don't build OWT with openssl (instead using boringssl), you application will fail to link due to ssl symbol conflicts.
+
+To build openssl from source by yourself:
+- Install and install Nasm from https://www.nasm.us, and add nasm.exe to your PATH. Create two folders under c:, for example, ssl_111n_bin & ssl_111n_dir.
+- Set VC env. Start from a command prompt and run(for example): `"C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\VC\Auxiliary\Build\vcvarsall.bat" x64`
+- Run `perl Configure VC-WIN64A --prefix=c:\ssl_111n_bin --openssldir=c:\ssl_111n_dir no-shared`
+- Run 'nmake && nmake install'. Pick up libssl.lib and libcyrpto.lib under c:\ssl_111n_bin directory. 
 
 ## Linux
 You don't need to specify OPENSSL_ROOT_DIR when running cmake,  but you need to make sure 1.1.1 openssl library will be found by `pkg-config --cflags --libs openssl` before running cmake.

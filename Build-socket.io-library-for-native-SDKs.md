@@ -35,9 +35,9 @@ Special notes for openssl verison:
 - If you link to TLS version of sioclient library, OWT SDK must be built with owt_use_openssl=true in gn args. (passing ssl_root to build script). If you don't build OWT with openssl (instead using boringssl), you application will fail to link due to ssl symbol conflicts.
 
 To build openssl from source by yourself:
-- Install and install Nasm from https://www.nasm.us, and add nasm.exe to your PATH. Create two folders under c:, for example, ssl_111n_bin & ssl_111n_dir.
+- Install and install Nasm from https://www.nasm.us, and add nasm.exe to your PATH. Create two folders under root of `C:`, for example, `ssl_111n_bin` & `ssl_111n_dir`.
 - Set VC env. Start from a command prompt and run(for example): `"C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\VC\Auxiliary\Build\vcvarsall.bat" x64`
-- Run `perl Configure VC-WIN64A --prefix=c:\ssl_111n_bin --openssldir=c:\ssl_111n_dir no-shared`
+- Go to openssl source directory, run `perl Configure VC-WIN64A --prefix=c:\ssl_111n_bin --openssldir=c:\ssl_111n_dir no-shared`
 - Run 'nmake && nmake install'. Pick up libssl.lib and libcyrpto.lib under c:\ssl_111n_bin directory. 
 
 ## Linux
